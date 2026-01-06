@@ -2,6 +2,7 @@ const router = require("express").Router();
 const db = require("../config/db");
 
 router.get("/health", async (req, res) => {
+  
   let dbStatus = "connected";
 
   try {
