@@ -11,6 +11,7 @@ module.exports = async function processPayment(method) {
   const testMode = process.env.TEST_MODE === "true";
 
   // ---- TEST MODE (FOR EVALUATION) ----
+  
   if (testMode) {
     const delay = Number(process.env.TEST_PROCESSING_DELAY || 1000);
     await sleep(delay);
