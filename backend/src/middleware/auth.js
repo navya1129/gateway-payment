@@ -7,6 +7,7 @@ module.exports = async function auth(req, res, next) {
   if (!apiKey || !apiSecret) {
     return res.status(401).json({
       error: {
+        
         code: "AUTHENTICATION_ERROR",
         description: "Invalid API credentials"
       }
