@@ -12,6 +12,7 @@ function generateOrderId() {
  * GET /api/v1/orders/:order_id/public
  * Public order fetch for checkout page
  */
+
 router.get("/api/v1/orders/:order_id/public", async (req, res) => {
   const { order_id } = req.params;
 
