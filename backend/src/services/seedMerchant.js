@@ -1,6 +1,7 @@
 const db = require("../config/db");
 
 async function seedTestMerchant() {
+  
   await db.query(`
     INSERT INTO merchants (
       id, name, email, api_key, api_secret
