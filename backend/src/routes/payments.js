@@ -11,6 +11,7 @@ const {
 } = require("../services/validation");
 
 // Generate payment ID
+
 function generatePaymentId() {
   return "pay_" + crypto.randomBytes(8).toString("hex");
 }
