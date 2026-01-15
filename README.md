@@ -1,9 +1,10 @@
-💳 Payment Gateway with Multi-Method Processing & Hosted Checkout
+
+# 💳 Payment Gateway with Multi-Method Processing & Hosted Checkout
 
 A fully containerized payment gateway platform inspired by solutions like Razorpay and Stripe.
 This project showcases an end-to-end payment flow, merchant operations, and hosted checkout integration using a scalable, production-style architecture.
 
-📌 Project Summary
+## 📌 Project Summary
 
 This system enables:
 Merchant authentication and onboarding
@@ -13,8 +14,8 @@ A hosted checkout interface for customers
 A merchant dashboard displaying real-time transaction data
 The main focus of this project is on backend API design, payment validations, transaction state handling, and seamless frontend–backend integration.
 
-✨ Key Features
-🔐 Merchant Capabilities
+## ✨ Key Features
+### 🔐 Merchant Capabilities
 
 Login and authentication
 View API key and secret
@@ -23,27 +24,28 @@ Track successful payments
 Calculate payment success rate
 Access full transaction history
 
-💰 Payment Capabilities
+## 💰 Payment Capabilities
 
 UPI payments with proper VPA validation
 Card payment processing with validations
 Order-driven payment lifecycle
 Clear success and failure transaction states
 
-🧾 Checkout Flow
+## 🧾 Checkout Flow
 
 Dedicated hosted checkout page
 Simple and intuitive payment method selection
 Secure linkage between orders and payments
 
-🧱 Technology Stack
+## 🧱 Technology Stack
 Layer	Technology
 Backend	Node.js, Express
 Database	PostgreSQL
 Dashboard	HTML, CSS, JavaScript
 Checkout Page	HTML, CSS, JavaScript
 Containerization	Docker, Docker Compose
-🐳 Containerized Architecture
+
+## 🐳 Containerized Architecture
 
 All services are containerized and can be launched using a single Docker Compose command.
 
@@ -53,14 +55,15 @@ API	8000
 Merchant Dashboard	3000
 Checkout Page	3001
 PostgreSQL	5432
-🗄️ Database Design
+
+## 🗄️ Database Design
 
 The backend uses a relational PostgreSQL database with the following tables:
 Merchants
 Orders
 Payments
 
-💡 Design Considerations
+## 💡 Design Considerations
 
 Strong foreign key relationships
 Indexed columns for faster queries
@@ -69,22 +72,22 @@ Transaction-safe payment records
 🧪 Auto-Seeded Test Merchant
 A default test merchant is created automatically at startup.
 
-🔑 Dashboard Access
+## 🔑 Dashboard Access
 
 URL: http://localhost:3000/login.html
 Email: test@example.com
 Password: Any value
 
-▶️ Running the Application
-Requirements
+## ▶️ Running the Application
+### Requirements
 
 Docker
 Docker Compose
 Start Services
 docker-compose up -d
 
-🧪 Testing Options
-🌐 Browser-Based Testing
+## 🧪 Testing Options
+### 🌐 Browser-Based Testing
 
 Merchant Dashboard
 Hosted Checkout Page
@@ -95,13 +98,13 @@ Postman
 
 curl
 
-✅ Project Readiness
+## ✅ Project Readiness
 
 ✔ All mandatory features completed
 ✔ Backend APIs validated
 ✔ Frontend pages operational
 ✔ Docker setup verified
 ✔ Ready for evaluation and submission
-👤 Author
+## 👤 Author
 
 ***Navya Rayi***
